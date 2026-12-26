@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaani"
+version = "0.1.0"
+description = "Multilingual voice agent for public services, with interruptions, code-switching and human handoff."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Harshita Phulwani" }]
+keywords = ["voice-agent", "multilingual", "hindi", "civic-tech"]
+dependencies = []
+
+[project.scripts]
+vaani = "vaani.cli:main"
+
+[project.urls]
+Repository = "https://github.com/harshita-phulwani/vaani"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vaani = ["data/*", "web/*"]
